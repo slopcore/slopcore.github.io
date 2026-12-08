@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SLOPCORE — small software that fixes one annoying thing</title>
-  <meta name="description" content="Slopcore builds small, focused software: BrickToucher, a neon block puzzle for iPhone and Android, Mojicade, calm emoji puzzle games for iPhone, iPad and Android, MapToucher, a commute-based location finder, tzer, a day/night time zone viewer, MouseToucher, tap-to-click for the Apple Magic Mouse, and PinBench, a testbed that runs real embedded firmware on emulated hardware.">
+  <meta name="description" content="Slopcore builds small, focused software: BrickToucher, a neon block puzzle for iPhone and Android, Mojicade, calm emoji puzzle games for iPhone, iPad and Android, MapToucher, a commute-based location finder, tzer, a day/night time zone viewer, MouseToucher, tap-to-click for the Apple Magic Mouse, PinBench, a testbed that runs real embedded firmware on emulated hardware, and slopmail, self-hosted email on your own Cloudflare account.">
   <link rel="canonical" href="https://slopcore.io/">
   <meta name="theme-color" content="#0c0a12">
   <link rel="icon" href="favicon.png" type="image/png">
@@ -196,6 +196,8 @@
       font-size: 0.9rem;
       margin-bottom: 20px;
     }
+
+    .card code { font-family: inherit; color: var(--cyan); }
 
     .tags {
       display: flex;
@@ -390,6 +392,19 @@
           <div class="card-actions">
             <a class="btn btn-primary" href="https://pinbench.slopcore.io/">MORE</a>
             <a class="btn btn-ghost" href="https://github.com/slopcore/pinbench">SOURCE</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>SLOPMAIL</h2>
+          <p>Your own email, on your own Cloudflare account. Run <code>npx slopmail yourdomain.com</code> for webmail you can install on your phone, passkey sign-in and optional sending through Resend. Your mail stays in your account, and personal use fits the free tiers.</p>
+          <div class="tags">
+            <span class="tag">SELF-HOSTED</span>
+            <span class="tag">WEB APP</span>
+            <span class="tag">CLOUDFLARE</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://www.npmjs.com/package/slopmail">GET IT</a>
           </div>
         </article>
 
